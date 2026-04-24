@@ -1,6 +1,6 @@
 # Crusaders Athletic
 
-Match-day news app for Crusaders Athletic — React 19 + Vite 6 + Tailwind CSS 4.
+Match-day news app for Crusaders Athletic - React 19 + Vite 6 + Tailwind CSS 4.
 
 ## Run locally
 
@@ -12,6 +12,6 @@ Match-day news app for Crusaders Athletic — React 19 + Vite 6 + Tailwind CSS 4
 
 <img src="./public/felizala-reuben.png" alt="Felizala and Reuben at the new stadium" width="320">
 
-To **Felizala** and **Reuben** — the inspiration behind this build.
+To **Felizala** and **Reuben** - the inspiration behind this build.
 
 *May they have a lifetime of fun, joy, and love.*
